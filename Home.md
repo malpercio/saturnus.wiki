@@ -46,6 +46,15 @@ Also, when returning a date, we use [Moment.js](momentjs.com), so it can be easi
 
 And knowing that, just a glimpse at the methods and you're ready to go.
 
+### Instanciate Saturnus
+It doesn't matter whether you know crontab expressions, Saturnus will make the job!
+*If you know about crontab expressions you can instantiate Saturnus as [above](#quickstart)
+*On the other hand if have no idea of what a crontab expression is:
+´´´js
+let inst = Saturnus();
+´´´
+and will manage time as you'd like with the easy methods we've made for you see (expession auto-builder)[expession-auto-builder]
+
 ## Configuration
 
 When creating a parsed expression, you can use various options to change its behaviour. The defaults are shown below:
