@@ -47,7 +47,7 @@ Also, when returning a date, we use [Moment.js](momentjs.com), so it can be easi
 And knowing that, just a glimpse at the methods and you're ready to go.
 
 #### Instanciate Saturnus
-It doesn't matter whether you know crontab expressions, Saturnus will make the job!
+It doesn't matter whether you know crontab expressions or not, anyway Saturnus will make the job!
 * If you know about crontab expressions you can instantiate Saturnus as [above](#quickstart)
 * On the other hand if have no idea of what a crontab expression is:
 
