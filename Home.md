@@ -48,8 +48,9 @@ And knowing that, just a glimpse at the methods and you're ready to go.
 
 #### Instanciate Saturnus
 It doesn't matter whether you know crontab expressions, Saturnus will make the job!
-*If you know about crontab expressions you can instantiate Saturnus as [above](#quickstart)
-*On the other hand if have no idea of what a crontab expression is:
+* If you know about crontab expressions you can instantiate Saturnus as [above](#quickstart)
+* On the other hand if have no idea of what a crontab expression is:
+
 ```js
 let inst = Saturnus();
 ```
