@@ -36,7 +36,7 @@ console.log(a); //Prints true or false
 
 **Output:**
 * [JS iterator](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Iterators_and_Generators)
-  - A iterator that returns valid [moment](momentjs.com) instances.
+  - A iterator that returns valid [moment](https://momentjs.com/) instances.
 
 **Example:**
 ```js
