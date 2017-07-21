@@ -6,7 +6,6 @@ Welcome to the docs.
 1. [Introduction](#introduction)
 3. [Quickstart](#quickstart)
 4. [Configuration](#configuration)
-5. [Available methods](#available-methods)
 
 # Saturnus
 `Saturnus` is a cron parser for ES6, using [Moment.js](https://momentjs.com/) to parse into manageable dates.
