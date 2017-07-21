@@ -54,7 +54,7 @@ It doesn't matter whether you know crontab expressions, Saturnus will make the j
 ```js
 let inst = Saturnus();
 ```
-and will manage time as you'd like with the easy methods we've made for you see (expession auto-builder)[expession-auto-builder]
+and will manage time as you'd like with the easy methods we've made for you see [expession auto-builder](expession-auto-builder)
 
 ## Configuration
 
