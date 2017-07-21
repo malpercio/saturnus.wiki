@@ -2,8 +2,8 @@
 Welcome to the docs.
 
 ### Index
-1. [About this package](#about-this-package)
 1. [Installation](#installation)
+1. [Introduction](#introduction)
 3. [Quickstart](#quickstart)
 4. [Configuration](#configuration)
 5. [Available methods](#available-methods)
