@@ -60,3 +60,25 @@ while(!next.done){
 let pretty = chronos.prettify();
 console.log(pretty); //At every second, every minute ...
 ```
+
+## add[time property]
+---
+**Description:** Adds a cron expression to an already created one
+
+if have already instantiated Saturnus and you want to modify an specific time property, for example minutes, yo can do:
+
+`addMinutes('3-6')`
+
+it will add to your cron expression '3-6'
+
+another example a bit more clear:
+
+```js
+let exp = '* 12-20 * * *';
+let instance = new Parser(exp);
+instance.addHours('2-10');
+console.log(instance.getExpression()); //---> '* 12-20,2-10 * * *'
+```
+And there are this methods as time properties, i.e. there are the **addSeconds, addWeekday, addYear** methods and so on.
+
+They all do the same, just that they modify a different part of the cron expression.
