@@ -46,13 +46,13 @@ Also, when returning a date, we use [Moment.js](momentjs.com), so it can be easi
 
 And knowing that, just a glimpse at the methods and you're ready to go.
 
-### Instanciate Saturnus
+#### Instanciate Saturnus
 It doesn't matter whether you know crontab expressions, Saturnus will make the job!
 *If you know about crontab expressions you can instantiate Saturnus as [above](#quickstart)
 *On the other hand if have no idea of what a crontab expression is:
-´´´js
+```js
 let inst = Saturnus();
-´´´
+```
 and will manage time as you'd like with the easy methods we've made for you see (expession auto-builder)[expession-auto-builder]
 
 ## Configuration
