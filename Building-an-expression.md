@@ -1,5 +1,5 @@
-# Handle time without crontabs
-you won't have learn what this strange things like `4-3 * 1-6/2 3,6 *` mean.
+# Handle time without crontabs!
+You won't have learn what those danm crontab thingys(`4-3 * 1-6/2 3,6 *`).
 
 it is way much easier than that!
 
