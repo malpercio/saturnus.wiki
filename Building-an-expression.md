@@ -3,7 +3,7 @@ You won't have learn what those danm crontab thingys(`4-3 * 1-6/2 3,6 *`).
 
 it is way much easier than that!
 
-with these beautiful sintax we've made for you there will be no problem bro!
+With this syntax we've made for you there will be no problem
 
 for example if you want to have all the moments:
 ```js
@@ -19,7 +19,7 @@ chronos.parse()
   .exec();
 ```
 
-never the less you can also use cron expressions
+Nevertheless you can also use cron expressions
 
 ```js
 let chronos = new Saturnus('2 2 2 2 2');
