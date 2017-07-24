@@ -61,17 +61,15 @@ let pretty = chronos.prettify();
 console.log(pretty); //At every second, every minute ...
 ```
 
-## add[time property]
+## add[time property](partialExpression: string)
 ---
-**Description:** Adds a cron expression to an already created one
+**Description:** Adds a cron expression to an already created one. Available for all time properties, i.e. _addSeconds, addWeekdays, addYears_.
 
-if have already instantiated Saturnus and you want to modify an specific time property, for example minutes, yo can do:
+**Input:**
+* partialExpression
+  - Representation of the new partial cron expression
 
-`addMinutes('3-6')`
-
-it will add to your cron expression '3-6'
-
-another example a bit more clear:
+**Example:**
 
 ```js
 let exp = '* 12-20 * * *';
@@ -79,6 +77,36 @@ let instance = new Parser(exp);
 instance.addHours('2-10');
 console.log(instance.getExpression()); //---> '* 12-20,2-10 * * *'
 ```
-And there are this methods as time properties, i.e. there are the **addSeconds, addWeekday, addYear** methods and so on.
 
-They all do the same, just that they modify a different part of the cron expression.
+## set[time property](partialExpression: string)
+---
+**Description:** Sets a cron expression. Available for all time properties, i.e. _setSeconds, setWeekdays, setYears_.
+
+**Input:**
+* partialExpression
+  - Representation of the new partial cron expression
+
+**Example:**
+
+```js
+let exp = '* 12-20 * * *';
+let instance = new Parser(exp);
+instance.setHours('2-10');
+console.log(instance.getExpression()); //---> '* 2-10 * * *'
+```
+## remove[time property](partialExpression: string)
+---
+**Description:** Removes a cron expression. Available for all time properties, i.e. _removeSeconds, removeWeekdays, removeYears_.
+
+**Input:**
+* partialExpression
+  - Representation of the new partial cron expression
+
+**Example:**
+
+```js
+let exp = '* 8,12-20 * * *';
+let instance = new Parser(exp);
+instance.removeHours('2-10');
+console.log(instance.getExpression()); //---> '* 8 * * *'
+```
